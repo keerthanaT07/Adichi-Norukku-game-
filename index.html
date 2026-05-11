@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Adichu Norukku</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Adichu Norukku</h1>
+
+<div class="info">
+    <h2 id="turnText">Player 1 Turn</h2>
+</div>
+
+<div class="energy-container">
+    <div>
+        <p>Player 1 Energy</p>
+        <div class="bar">
+            <div id="energy1"></div>
+        </div>
+    </div>
+
+    <div>
+        <p>Player 2 Energy</p>
+        <div class="bar">
+            <div id="energy2"></div>
+        </div>
+    </div>
+</div>
+
+<div id="board">
+	<img id="player1"
+src="https://cdn-icons-png.flaticon.com/512/1250/1250615.png">
+
+<img id="player2"
+src="https://cdn-icons-png.flaticon.com/512/1250/1250615.png">
+
+<div id="confetti-container"></div>
+</div>
+
+<div class="controls">
+
+    <button onclick="strike(-1,0)">Left</button>
+
+    <button onclick="strike(0,-1)">Up</button>
+
+    <button onclick="strike(1,0)">Right</button>
+
+    <button onclick="strike(0,1)">Down</button>
+
+</div>
+
+<div class="buttons">
+
+    <button onclick="restartGame()">Restart</button>
+
+</div>
+
+<h1 id="winner"></h1>
+
+<script src="script.js"></script>
+
+</body>
+</html>
